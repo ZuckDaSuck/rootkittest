@@ -1,1 +1,0 @@
-Bezopasan marker za cross-view demo.
