@@ -1,0 +1,31 @@
+# ---- Kernel modul (Kbuild) artefakti ----
+*.ko
+*.mod
+*.mod.c
+*.mod.o
+*.o
+*.o.*
+.*.cmd
+*.cmd
+modules.order
+Module.symvers
+.tmp_versions/
+built-in.a
+*.dwo
+
+# ---- Userland build ----
+*.so
+*.a
+
+# Kompajlirane izvrsne datoteke (bez ekstenzije)
+drugi_pokusaj/hold_target
+prvi_pokusaj/crossview_lab
+
+# ---- Editor / alati ----
+.vscode/
+compile_commands.json
+*.swp
+*~
+
+# ---- Ostalo ----
+*.log
